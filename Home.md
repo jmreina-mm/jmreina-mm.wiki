@@ -1,3 +1,11 @@
 Welcome to the jmreina-mm wiki!
 
 Yes!!!
+
+Diagram Opens:
+- What are all the pieces in the boat solution?
+- How do they fit together?
+- Why are they architected like that?
+- What pieces are there to make a whole block soln
+- Where is an overview of this system?
+- Where are the block diagram
