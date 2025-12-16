@@ -2,6 +2,8 @@ Welcome to the jmreina-mm wiki!
 
 Yes!!!
 
+* [[AI Processing Support]]
+
 # Opens
 
 ## Diagram Opens
