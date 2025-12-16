@@ -37,6 +37,8 @@ And careful, Copilot pauses when you lock the screen or go away -
 
 <img width="817" height="227" alt="image" src="https://github.com/user-attachments/assets/c77be41b-de71-4fb1-b0b0-1e1d0c869732" />
 
+_"So, if you lock your computer and do not send any input, the work will effectively pause until you check back in, even in the Visual Studio Copilot plugin."_
+
 ---
 
 ## Methods for Effective Collaboration
