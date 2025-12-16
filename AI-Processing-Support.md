@@ -33,6 +33,12 @@ Does that clear it up?
 
 ---
 
+And careful, Copilot pauses when you lock the screen or go away - 
+
+<img width="817" height="227" alt="image" src="https://github.com/user-attachments/assets/c77be41b-de71-4fb1-b0b0-1e1d0c869732" />
+
+---
+
 ## Methods for Effective Collaboration
 
 ### 1. Clear and Specific Requests
