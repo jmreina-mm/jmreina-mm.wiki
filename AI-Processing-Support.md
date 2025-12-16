@@ -90,6 +90,4 @@ This page outlines effective methods and considerations for working together wit
 
 *This page is maintained by Justin Reina, Embedded Connectivity Engineering
 
-&nbsp;
-
 [Home](https://github.com/jmreina-mm/jmreina-mm/wiki)
