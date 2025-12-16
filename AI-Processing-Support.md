@@ -1,0 +1,91 @@
+
+# Collaborating with Copilot on Code & Task Processing
+
+## Overview
+
+This page outlines effective methods and considerations for working together with Copilot AI to process code, port applications, and manage development tasks. Following these guidelines will help maximize productivity, maintain clarity, and ensure smooth collaboration.
+
+---
+
+## Methods for Effective Collaboration
+
+### 1. Clear and Specific Requests
+
+- Provide detailed context and objectives for each task.
+- Share relevant source files, examples, or references upfront.
+- Specify preferred coding styles, conventions, or output formats.
+
+### 2. Incremental Development
+
+- Break complex tasks into smaller, manageable parts.
+- Review and validate each part before proceeding.
+- Use iterative feedback to refine outputs and implementations.
+
+### 3. Use of Structured Inputs
+
+- Supply structured data (e.g., JSON, code snippets) for parsing or transformation.
+- Provide sample inputs and expected outputs for testing and validation.
+- Maintain consistent folder structures and naming conventions.
+
+### 4. Validation and Testing
+
+- Employ automated test harnesses to verify output correctness.
+- Use golden files or reference outputs for byte-for-byte comparisons.
+- Run smoke tests early to catch integration issues.
+
+### 5. Documentation and Communication
+
+- Maintain clear README files with usage instructions.
+- Document assumptions, limitations, and open questions.
+- Use comments and docstrings to clarify code intent.
+
+---
+
+## Considerations When Working with Copilot
+
+### Real-Time Interaction
+
+- Copilot operates reactively and requires your input to proceed.
+- Progress happens during active sessions; it does not work autonomously.
+- Regular check-ins help keep tasks on track and clarify requirements.
+
+### Automation and Scheduling
+
+- For long-running or overnight tasks, consider local automation scripts.
+- Use Copilot to help design and debug these workflows.
+- Bring results back to Copilot for analysis or next steps.
+
+### Version Control and Collaboration
+
+- Commit generated code and test vectors to version control regularly.
+- Use branches or tags to manage different phases or iterations.
+- Share repository links or file sets for efficient review.
+
+### Security and Privacy
+
+- Avoid sharing sensitive or proprietary information unnecessarily.
+- Use sanitized or anonymized data when possible.
+- Follow company policies on data handling and intellectual property.
+
+---
+
+## Recommended Workflow Example
+
+1. **Prepare Inputs:** Organize source files, JSON configs, and test vectors.
+2. **Initial Port:** Generate skeleton code with Copilot’s help.
+3. **Iterate:** Refine serialization, logic, and output formatting.
+4. **Validate:** Run automated tests and compare against golden outputs.
+5. **Package:** Prepare executables or deployable artifacts.
+6. **Document:** Update README and wiki pages with usage and notes.
+
+---
+
+## Additional Resources
+
+- GitHub Copilot Documentation
+- Python Packaging Guide
+- Effective Code Review Practices
+
+---
+
+*This page is maintained by Justin Reina, Embedded Connectivity Engineering
