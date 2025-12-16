@@ -9,6 +9,7 @@ This page outlines effective methods and considerations for working together wit
 
 * [AI Tooling at Work](https://erisdar.atlassian.net/wiki/spaces/erisdar/pages/16515084/AI+Tooling+at+Work)  <span style="color:red;">_Jreina Wiki_</span>
 
+---
 
 This is so confusing, answer my questions directly please
 
@@ -27,6 +28,8 @@ So as long as you send a message every 15 minutes, the work will continue withou
 No risk of me stopping early if you check in regularly with a message.
 
 Does that clear it up?
+
+---
 
 ## Methods for Effective Collaboration
 
