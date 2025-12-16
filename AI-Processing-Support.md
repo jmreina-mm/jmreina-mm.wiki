@@ -5,6 +5,7 @@
 
 This page outlines effective methods and considerations for working together with Copilot AI to process code, port applications, and manage development tasks. Following these guidelines will help maximize productivity, maintain clarity, and ensure smooth collaboration.
 
+* [AI Tooling at Work](https://erisdar.atlassian.net/wiki/spaces/erisdar/pages/16515084/AI+Tooling+at+Work) _Jreina Wiki_
 ---
 
 ## Methods for Effective Collaboration
