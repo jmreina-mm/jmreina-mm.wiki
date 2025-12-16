@@ -7,8 +7,6 @@ This page outlines effective methods and considerations for working together wit
 
 * [AI Tooling at Work](https://erisdar.atlassian.net/wiki/spaces/erisdar/pages/16515084/AI+Tooling+at+Work)  <span style="color:red;">_Jreina Wiki_</span>
 
----
-
 ## Methods for Effective Collaboration
 
 ### 1. Clear and Specific Requests
@@ -41,8 +39,6 @@ This page outlines effective methods and considerations for working together wit
 - Document assumptions, limitations, and open questions.
 - Use comments and docstrings to clarify code intent.
 
----
-
 ## Considerations When Working with Copilot
 
 ### Real-Time Interaction
@@ -69,8 +65,6 @@ This page outlines effective methods and considerations for working together wit
 - Use sanitized or anonymized data when possible.
 - Follow company policies on data handling and intellectual property.
 
----
-
 ## Recommended Workflow Example
 
 1. **Prepare Inputs:** Organize source files, JSON configs, and test vectors.
@@ -80,15 +74,11 @@ This page outlines effective methods and considerations for working together wit
 5. **Package:** Prepare executables or deployable artifacts.
 6. **Document:** Update README and wiki pages with usage and notes.
 
----
-
 ## Additional Resources
 
 - GitHub Copilot Documentation
 - Python Packaging Guide
 - Effective Code Review Practices
-
----
 
 &nbsp;
 
