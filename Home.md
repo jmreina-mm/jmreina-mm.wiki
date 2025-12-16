@@ -2,7 +2,10 @@ Welcome to the jmreina-mm wiki!
 
 Yes!!!
 
-Diagram Opens:
+# Opens
+
+## Diagram Opens
+
 - What are all the pieces in the boat solution?
 - How do they fit together?
 - Why are they architected like that?
