@@ -41,6 +41,10 @@ _"So, if you lock your computer and do not send any input, the work will effecti
 
 ---
 
+And be VERY CAREFUL, your running conversation doesn't max and time out - or code generation work is lost. A risk with Copilot, that Justin has encountered a few times.
+
+---
+
 ## Methods for Effective Collaboration
 
 ### 1. Clear and Specific Requests
