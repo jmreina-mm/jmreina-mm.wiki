@@ -1,10 +1,6 @@
 Welcome to the jmreina-mm wiki!
 
-Yes!!!
-
 * [[AI Processing Support]]
-
-* [[How I keep these running ‐ Secure AI Copilot Conversations to Generate new code]]
 
 # Opens
 
