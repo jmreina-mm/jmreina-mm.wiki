@@ -4,8 +4,6 @@ Yes!!!
 
 * [[AI Processing Support]]
 
-&nbsp;
-
 * [[How I keep these running ‐ Secure AI Copilot Conversations to Generate new code]]
 
 # Opens
