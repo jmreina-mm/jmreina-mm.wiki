@@ -10,4 +10,4 @@ Sometimes pip gets hairy, this works for me -
 
 &nbsp;
 
-[[Software|Software Support]]
+[[Python]] | [[Software|Software Support]]
