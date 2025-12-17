@@ -3,6 +3,8 @@
 
 - [[pyinstaller]]
 
+- [[venv]]
+
 &nbsp;
 
 &nbsp;
