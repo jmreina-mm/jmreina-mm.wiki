@@ -40,6 +40,7 @@ venv\Scripts\activate
 
 pip install --upgrade pip
 pippip install pyinstallerShow more lines
+```
 
 ## Build an EXE from your script
 ```
@@ -78,8 +79,9 @@ Expected on corporate images—pip automatically switches to user installs. That
 * pyinstaller: command not found after install:
 Use the module form: py -m PyInstaller --version
 or call the full script path:
+```
 "%AppData%\Python\Python311\Scripts\pyinstaller.exe" --version
-
+```
 
 * Antivirus/Endpoint Protection blocks EXE output:
 If your build succeeds but EXE vanishes/quarantines, we can add --noupx or adjust build options; worst case, request an exception via IT.
