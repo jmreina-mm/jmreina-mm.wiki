@@ -17,7 +17,7 @@ py -m pip install pyinstaller
 ```
 ## Verify PyInstaller (two ways—use either):
 ```
-py -m PyInstaller --versionShow more lines
+py -m PyInstaller --version
 ```
 _or (direct exe in your user Scripts folder):_
 ```
