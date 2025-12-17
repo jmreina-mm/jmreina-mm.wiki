@@ -1,18 +1,21 @@
 Sometimes pip gets hairy, this works for me - 
 
-Check pip (user install is fine on corporate devices):
+# Install
+
+## Check pip
+* user install is fine on corporate devices):
 
 BATpy -m pip --versionShow more lines
 
-Upgrade pip:
+## Upgrade pip:
 
 BATpy -m pip install --upgrade pip``Show more lines
 
-Install PyInstaller (user mode):
+## Install PyInstaller (user mode):
 
 BATpy -m pip install pyinstallerShow more lines
 
-Verify PyInstaller (two ways—use either):
+## Verify PyInstaller (two ways—use either):
 
 BATpy -m PyInstaller --versionShow more lines
 or (direct exe in your user Scripts folder):
@@ -23,10 +26,11 @@ C:\Users\<YOU>\AppData\Roaming\Python\Python311\Scripts
 That folder isn’t on PATH, which is OK—use py -m PyInstaller or the full path as above.
 
 
-✅ Recommended (per‑project virtual environment)
+# ✅ Recommended (per‑project virtual environment)
 This keeps dependencies isolated and avoids policy conflicts:
 BATcd C:\Users\JREINA\your-project-folderpy -m venv venvvenv\Scripts\activatepip install --upgrade pippippip install pyinstallerShow more lines
-Build an EXE from your script
+
+## Build an EXE from your script
 BATpyinstaller --onefile your_script.py``Show more lines
 Outputs will be under:
 dist\your_script.exe
@@ -37,12 +41,11 @@ your_script.spec
 Since your PATH is locked down, running inside the activated venv is the smoothest: venv\Scripts\pyinstaller.exe will be directly available.
 
 
-🧪 Quick sanity check
+# 🧪 Quick sanity check
 Run these and paste the output if anything looks off:
 BATpy --versionpy -m pip --versionpy -m pip show pyinstallerpy -m PyInstaller --versionShow more lines
 
-Common gotchas (and fixes)
-
+# Common gotchas (and fixes)
 
 Still in REPL?
 Prompt shows >>>. Use exit() or Ctrl+Z then Enter to return to the terminal.
