@@ -1,7 +1,7 @@
 
 - [[pip]]
 
-- pyinstaller
+- [[pyinstaller]]
 
 &nbsp;
 
