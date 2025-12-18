@@ -9,6 +9,8 @@ This page outlines effective methods and considerations for working together wit
 
 * [[How I keep these running ‐ Secure AI Copilot Conversations to Generate new code]]
 
+* [[VS Code vs MS 365 Desktop]]
+
 * [AI Tooling at Work](https://erisdar.atlassian.net/wiki/spaces/erisdar/pages/16515084/AI+Tooling+at+Work)  <span style="color:red;">_Jreina Wiki_</span>
 
 ---
