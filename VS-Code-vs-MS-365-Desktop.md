@@ -132,3 +132,13 @@ Use the right tool for the task:
 - **Discussion/Learning** → Desktop or VS Code
 - **Porting/Refactoring** → VS Code
 
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+[[AI Processing Support]]
