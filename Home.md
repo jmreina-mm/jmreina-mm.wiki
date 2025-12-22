@@ -6,6 +6,10 @@ Welcome to the jmreina-mm wiki!
 
 # Opens
 
+## Qt Port Model
+
+* [Task 10319 - Replace QT FileCompressor with Python alternative](https://dev.azure.com/mercury-ase/Connectivity/_workitems/edit/10319) _(DevOps)_
+
 ## Diagram Opens
 
 - What are all the pieces in the boat solution?
