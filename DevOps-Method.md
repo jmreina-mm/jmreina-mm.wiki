@@ -3,8 +3,6 @@
 ## Overview
 This guide explains how to track effort hours in Azure DevOps using **Tasks**, **Completed Work**, and **Remaining Work** fields. It also covers weekly roll-ups, common patterns, and practical steps for quick updates.
 
----
-
 ## Day-to-Day Workflow
 
 ### Start of Day
@@ -25,8 +23,6 @@ This guide explains how to track effort hours in Azure DevOps using **Tasks**, *
 
 > This takes 30–60 seconds per Task and keeps rollups accurate without separate timesheet entry.
 
----
-
 ## Weekly Roll-Ups & Manager Visibility
 Teams usually roll up time at one of these levels:
 - **Per Task** → Hours show on the Task and sum to the Story/Feature via parent-child links.
@@ -34,8 +30,6 @@ Teams usually roll up time at one of these levels:
 - **Per Project** → Queries/dashboards can show your hours across all work items you touched this week.
 
 If your team uses **Capacity** (in **Boards → Sprints → Capacity**), set your hours per day so the sprint view shows planned vs. actual.
-
----
 
 ## Common Patterns Teams Use
 ### Pattern A: Estimate Once, Maintain Remaining Work
@@ -52,8 +46,6 @@ If your team uses **Capacity** (in **Boards → Sprints → Capacity**), set you
 - Story/Backlog Item uses **Story Points** (not hours).
 - Child Tasks carry **Original Estimate**, **Remaining Work**, and **Completed Work** (hours).
 - Common in Scrum: points for product scope; hours for engineering time.
-
----
 
 ## Practical How-To Steps
 ### Update Hours Quickly
