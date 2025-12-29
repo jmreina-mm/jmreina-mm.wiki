@@ -20,7 +20,9 @@
     * [.md](https://github.com/ErisdarRef/style/blob/mercury/Work/style.md)
     * [.txt](https://github.com/ErisdarRef/style/blob/mercury/Work/sectioned%20text.txt)
 * Help Menu Support
-  * Displays user help menu for '-h', '-help', '--h', '--help or '/?' input CLI arguments
+  * Displays user help menu for '_-h_', '_-help_', '_--h_', '_--help_' or '_/?_' input CLI arguments
+
+<img width="25%" height="25%" alt="Example" src="https://github.com/user-attachments/assets/521818af-4eed-4dd8-9f4c-0f1914c30600" />
 
 ## Form
 
