@@ -17,7 +17,7 @@
     * [.gitignore](https://github.com/ErisdarRef/style/blob/mercury/.gitignore)
     * [.bat](https://github.com/ErisdarRef/style/blob/mercury/Work/style.bat)
     * [.json](https://github.com/ErisdarRef/style/blob/mercury/Work/style.json)
-    * [README.md](https://github.com/ErisdarRef/style/blob/mercury/Work/style.md)
+    * [.md](https://github.com/ErisdarRef/style/blob/mercury/Work/style.md)
 
 ## Form
 
