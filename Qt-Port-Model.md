@@ -12,7 +12,7 @@
 ## Style
 
 * Templates
-  * [Jreina Style Repository](https://github.com/ErisdarRef/style/tree/mercury) _(public)_
+  * [Jreina Style Repository](https://github.com/ErisdarRef/style/tree/mercury) _(public, general templates for use at Mercury)_
     * [.py](https://github.com/ErisdarRef/style/blob/mercury/Work/style.py)
     * [.gitignore](https://github.com/ErisdarRef/style/blob/mercury/.gitignore)
     * [.bat](https://github.com/ErisdarRef/style/blob/mercury/Work/style.bat)
