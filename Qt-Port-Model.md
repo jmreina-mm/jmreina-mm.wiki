@@ -15,6 +15,7 @@
   * [Jreina Style Repository](https://github.com/ErisdarRef/style) _(public)_
     * [style.py](https://github.com/ErisdarRef/style/blob/main/Work/style.py)
     * [.gitignore](https://github.com/ErisdarRef/style/blob/main/.gitignore)
+    * [.bat](https://github.com/ErisdarRef/style/blob/main/.bat)
     * [README.md](https://github.com/ErisdarRef/style/blob/main/README.md)
 
 ## Form
