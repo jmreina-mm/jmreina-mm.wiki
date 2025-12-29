@@ -12,11 +12,12 @@
 ## Style
 
 * Templates
-  * [Jreina Style Repository](https://github.com/ErisdarRef/style) _(public)_
-    * [style.py](https://github.com/ErisdarRef/style/blob/main/Work/style.py)
-    * [.gitignore](https://github.com/ErisdarRef/style/blob/main/.gitignore)
-    * [.bat](https://github.com/ErisdarRef/style/blob/main/.bat)
-    * [README.md](https://github.com/ErisdarRef/style/blob/main/README.md)
+  * [Jreina Style Repository](https://github.com/ErisdarRef/style/tree/mercury) _(public)_
+    * [.py](https://github.com/ErisdarRef/style/blob/mercury/Work/style.py)
+    * [.gitignore](https://github.com/ErisdarRef/style/blob/mercury/.gitignore)
+    * [.bat](https://github.com/ErisdarRef/style/blob/mercury/Work/style.bat)
+    * [.json](https://github.com/ErisdarRef/style/blob/mercury/Work/style.json)
+    * [README.md](https://github.com/ErisdarRef/style/blob/mercury/Work/style.md)
 
 ## Form
 
