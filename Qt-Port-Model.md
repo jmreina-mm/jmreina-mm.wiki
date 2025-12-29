@@ -19,10 +19,10 @@
     * [.json](https://github.com/ErisdarRef/style/blob/mercury/Work/style.json)
     * [.md](https://github.com/ErisdarRef/style/blob/mercury/Work/style.md)
     * [.txt](https://github.com/ErisdarRef/style/blob/mercury/Work/sectioned%20text.txt)
+<img align="right" width="25%" height="25%" alt="Example Help Menu" src="https://github.com/user-attachments/assets/521818af-4eed-4dd8-9f4c-0f1914c30600" />
+
 * Help Menu Support
   * Displays user help menu for '_-h_', '_-help_', '_--h_', '_--help_' or '_/?_' input CLI arguments
-
-<img width="25%" height="25%" alt="Example" src="https://github.com/user-attachments/assets/521818af-4eed-4dd8-9f4c-0f1914c30600" />
 
 ## Form
 
