@@ -3,6 +3,8 @@
 
 * [Task 10319 - Replace QT FileCompressor with Python alternative](https://dev.azure.com/mercury-ase/Connectivity/_workitems/edit/10319) _(DevOps)_
 
+<img width="100%" height="100%" alt="image" src="https://github.com/user-attachments/assets/065df5a7-c8b3-4d44-a740-b0e3750c297d" />
+
 # Established Model
 
 <img width="50%" height="50%" src="https://github.com/user-attachments/assets/5704b912-9b89-4557-b7ff-5c4ec476325a" />
