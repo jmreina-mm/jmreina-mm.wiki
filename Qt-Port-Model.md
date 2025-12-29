@@ -19,6 +19,8 @@
     * [.json](https://github.com/ErisdarRef/style/blob/mercury/Work/style.json)
     * [.md](https://github.com/ErisdarRef/style/blob/mercury/Work/style.md)
     * [.txt](https://github.com/ErisdarRef/style/blob/mercury/Work/sectioned%20text.txt)
+* Help Menu Support
+  * Displays user help menu for '-h', '-help', '--h', '--help or '/?' input CLI arguments
 
 ## Form
 
