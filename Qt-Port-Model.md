@@ -9,6 +9,16 @@
 
 # Established Model
 
+## Style
+
+* Templates
+  * [Jreina Style Repository](https://github.com/ErisdarRef/style) _(public)_
+    * [style.py](https://github.com/ErisdarRef/style/blob/main/Work/style.py)
+    * [.gitignore](https://github.com/ErisdarRef/style/blob/main/.gitignore)
+    * [README.md](https://github.com/ErisdarRef/style/blob/main/README.md)
+
+## Form
+
 <img width="50%" height="50%" src="https://github.com/user-attachments/assets/5704b912-9b89-4557-b7ff-5c4ec476325a" />
 
 &nbsp;
