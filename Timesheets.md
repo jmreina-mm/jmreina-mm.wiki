@@ -23,6 +23,8 @@ $${\color{red}Status \space - \space Issue \space with \space User \space login,
 * Opens
   * You will need approval for PTO on 12/24, 12/26 & 12/31.
 
+&nbsp;
+
 Save and submit.
 
 &nbsp;
