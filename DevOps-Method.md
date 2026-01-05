@@ -24,8 +24,6 @@ This guide explains how to track effort hours in Azure DevOps using **Tasks**, *
 
 > This takes 30–60 seconds per Task and keeps rollups accurate without separate timesheet entry.
 
----
-
 ## Weekly Roll-Ups & Manager Visibility
 Teams usually roll up time at one of these levels:
 - **Per Task** → Hours show on the Task and sum to the Story/Feature via parent-child links.
