@@ -7,11 +7,13 @@ Getting paid for my contract work at Mercury Marine
 
 # 2. LTTS Timesheet - 
 
-* Kaleidoscope timesheets? $${\color{red}Status \space - \space My \space LTTS \space email \space will \space not \space log \space in \space for \space access}$$
+* Kaleidoscope timesheets? 
+$${\color{red}Status \space - \space My \space LTTS \space email \space will \space not \space log \space in \space for \space access}$$
 
 # 2. Start - Mercury timesheet.
 
-* Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm. $${\color{red}Status \space - \space Issue \space with \space User \space login, \space Please \space contact \space System \space Administrator}$$
+* Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm. 
+$${\color{red}Status \space - \space Issue \space with \space User \space login, \space Please \space contact \space System \space Administrator}$$
 
 
 * Navigate to Oracle Time & Labor (OTL) → Create Timecard.
