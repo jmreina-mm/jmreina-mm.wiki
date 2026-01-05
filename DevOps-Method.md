@@ -4,8 +4,6 @@
 ## Overview
 This guide explains how to track effort hours in Azure DevOps using **Tasks**, **Completed Work**, and **Remaining Work** fields. It also covers weekly roll-ups, common patterns, and practical steps for quick updates.
 
----
-
 ## Day-to-Day Workflow
 
 ### Start of Day
@@ -36,9 +34,8 @@ Teams usually roll up time at one of these levels:
 
 If your team uses **Capacity** (in **Boards → Sprints → Capacity**), set your hours per day so the sprint view shows planned vs. actual.
 
----
-
 ## Common Patterns Teams Use
+
 ### Pattern A: Estimate Once, Maintain Remaining Work
 - Set **Original Estimate/Effort** before starting.
 - Each day: add to **Completed Work** and reduce **Remaining Work**.
@@ -54,9 +51,8 @@ If your team uses **Capacity** (in **Boards → Sprints → Capacity**), set you
 - Child Tasks carry **Original Estimate**, **Remaining Work**, and **Completed Work** (hours).
 - Common in Scrum: points for product scope; hours for engineering time.
 
----
-
 ## Practical How-To Steps
+
 ### Update Hours Quickly
 1. Go to **Boards → Sprints → [Current Iteration] → Tasks**.
 2. Open task → set:
@@ -77,14 +73,18 @@ If your team uses **Capacity** (in **Boards → Sprints → Capacity**), set you
 - **Dashboards → Edit → Add a Query Tile** with your saved query.
 - Configure summary to show **sum of Completed Work**.
 
----
-
 ## New Practice: Pull Requests in Azure DevOps
 Pull Requests (PRs) are new to our organization and will help improve code quality and collaboration. Our team lead, **Scott**, recommends starting simple:
 - **Require one reviewer per Pull Request** for now.
 - This helps us get familiar with the tool without slowing down development.
 - Over time, we can increase review requirements as the team matures in PR usage.
 
----
+&nbsp;
+
+&nbsp;
+
+&nbsp;
+
+&nbsp;
 
 [Home](https://github.com/jmreina-mm/jmreina-mm/wiki)
