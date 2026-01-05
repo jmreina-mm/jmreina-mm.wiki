@@ -2,19 +2,23 @@ Getting paid for my contract work at Mercury Marine
 
 # 1. Pentangle Timesheet - Onedrive?
 
-* https://pentangletech-my.sharepoint.com/:f:/p/syed_ahmed/IgBPDGbcVF5cTa6D_Wge1IYbAe83jHb4pjkD_Ea98ZJuUoM?e=5%3arbd2NN&at=9
+* [PTS/USA/Employees/LTTS/Justin Reina](https://pentangletech-my.sharepoint.com/personal/syed_ahmed_pentangletech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fsyed%5Fahmed%5Fpentangletech%5Fcom%2FDocuments%2FGooge%20Drive%2FPTS%20Corporate%2FPTS%5FAccounts%2FPTS%5FUSA%5FMaster%20Folder%2F01%5FEmployees%2F02%5FLTTS%2FJustin%20Reina&ga=1) $${\color{grey}(OneDrive)}$$
+
 
 # 2. LTTS Timesheet - 
 
-* Kaleidoscope timesheets? My LTTS email will not log in for access
+* Kaleidoscope timesheets? $${\color{red}Status \space - \space My \space LTTS \space email \space will \space not \space log \space in \space for \space access}$$
 
 # 2. Start - Mercury timesheet.
 
-* Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm.
+* Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm. $${\color{red}Status \space - \space Issue \space with \space User \space login, \space Please \space contact \space System \space Administrator}$$
+
+
 * Navigate to Oracle Time & Labor (OTL) → Create Timecard.
 * Enter 8 hours per day worked, and for holidays/PTO:
-  * 12/25: Mark as holiday (if system allows).
-  * 12/24 & 12/26: Leave blank or mark as PTO if option exists.
+  * 12/25 & 1/1 are company holidays
+  * 12/24, 12/26 & 12/31 are closed for work.
+  * You will need approval for PTO on 12/24, 12/26 & 12/31.
 
 Save and submit.
 
