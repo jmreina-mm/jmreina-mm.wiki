@@ -2,7 +2,7 @@
 
 * MFD - Multi-Function Display
 
-* PJ2 - ?
+* PJ2 - PJ2 - 'Precision Joystick v2'?
 
 &nbsp;
 
