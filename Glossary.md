@@ -1,9 +1,9 @@
 
 # Vocabulary
 
-* Noki - keyless ignition, replacing keys with buttons and pin pad
+* [Noki](https://dev.azure.com/mercury-ase/Connectivity/_wiki/wikis/Callisto.wiki/356/Noki) - keyless ignition, replacing keys with buttons and pin pad
 
-* Sailfish - Horsepower boost on some engines
+* [Sailfish](https://dev.azure.com/mercury-ase/Connectivity/_wiki/wikis/Callisto.wiki/360/Sailfish) - Horsepower boost on some engines
 
 # Acronyms
 
