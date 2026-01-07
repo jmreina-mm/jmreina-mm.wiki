@@ -1,3 +1,12 @@
+
+# Vocabulary
+
+* Noki - keyless ignition, replacing keys with buttons and pin pad
+
+* Sailfish - Horsepower boost on some engines
+
+# Acronyms
+
 * AP - Access Point
 
 * MFD - Multi-Function Display
