@@ -31,4 +31,4 @@ Welcome to the jmreina-mm wiki!
 
 &nbsp;
 
-[Repo](https://github.com/jmreina-mm)
+[Repo](https://github.com/jmreina-mm) | [[Glossary]]
