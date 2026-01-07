@@ -4,6 +4,7 @@ Getting paid for my contract work at Mercury Marine
 
 * [PTS/USA/Employees/LTTS/Justin Reina](https://pentangletech-my.sharepoint.com/personal/syed_ahmed_pentangletech_com/_layouts/15/onedrive.aspx?id=%2Fpersonal%2Fsyed%5Fahmed%5Fpentangletech%5Fcom%2FDocuments%2FGooge%20Drive%2FPTS%20Corporate%2FPTS%5FAccounts%2FPTS%5FUSA%5FMaster%20Folder%2F01%5FEmployees%2F02%5FLTTS%2FJustin%20Reina&ga=1) $${\color{grey}(OneDrive)}$$
 
+* Kaleidoscope ... ?
 
 # 2. LTTS Timesheet - 
 
