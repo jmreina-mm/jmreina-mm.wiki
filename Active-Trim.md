@@ -1,5 +1,5 @@
 
-* [Active Trim Automatic Boat Motor Trim](https://www.mercurymarine.com/us/en/gauges-and-controls/controls/active-trim)](https://www.mercurymarine.com/us/en/gauges-and-controls/controls/active-trim)
+* [Active Trim Automatic Boat Motor Trim](https://www.mercurymarine.com/us/en/gauges-and-controls/controls/active-trim)
 
 # Ref
 
