@@ -7,7 +7,7 @@
 
 # Acronyms
 
-* AP - Access Point
+* AP - Autopilot
 
 * MFD - Multi-Function Display
 
