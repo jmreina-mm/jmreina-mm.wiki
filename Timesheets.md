@@ -10,12 +10,12 @@ Getting paid for my contract work at Mercury Marine
 
 * Kaleidoscope timesheets? <br>
 
-* [MyLTTS](https://myltts.ltts.com) (login outside of Mercury network)<br>
+* [MyLTTS](https://myltts.ltts.com) (login outside of Mercury network)<br><br>
 $${\color{red}Status \space - \space My \space LTTS \space email \space will \space not \space log \space in \space for \space access}$$
 
 # 3. Mercury Timesheet
 
-* Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm. <br>
+* Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm. <br><br>
 $${\color{red}Status \space - \space Issue \space with \space User \space login, \space Please \space contact \space System \space Administrator}$$
 
 * Navigate to [Oracle Time & Labor (OTL)](http://mmebsprod.brunswick.com) → Create Timecard.
