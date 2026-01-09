@@ -13,7 +13,7 @@
 
 * PJ2 - PJ2 - 'Precision Joystick v2'?
 
-* LCM - Lifecycle Management?
+* LCM - Low-cost Module
 
 #  Four Moons of Jupiter
 
