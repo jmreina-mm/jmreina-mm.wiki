@@ -28,7 +28,7 @@ $${\color{red}Status \space - \space Issue \space with \space User \space login,
 
 * To start out you will be putting your work into two “Project(s)” in OTL.
 
-Outside Services Time - (Straight Time)
+* _'Type'_ - Outside Services Time - (Straight Time)
 
 * All of your onboarding and non-project type work goes under this:
   * _106409 - Applied Software Engr (PD&E)_
