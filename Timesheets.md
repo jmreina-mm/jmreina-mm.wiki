@@ -16,7 +16,7 @@ $${\color{red}Status \space - \space My \space LTTS \space email \space will \sp
 * Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm. <br>
 $${\color{red}Status \space - \space Issue \space with \space User \space login, \space Please \space contact \space System \space Administrator}$$
 
-* Navigate to Oracle Time & Labor (OTL) → Create Timecard.
+* Navigate to [Oracle Time & Labor (OTL)](http://mmebsprod.brunswick.com) → Create Timecard.
 * Enter 8 hours per day worked, and for holidays/PTO:
   * Company Holiday: 12/25, 1/1
   * Company Closed: 12/24, 12/26 & 12/31
