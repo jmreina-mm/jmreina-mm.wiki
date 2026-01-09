@@ -5,6 +5,7 @@
 
 * [Sailfish](https://dev.azure.com/mercury-ase/Connectivity/_wiki/wikis/Callisto.wiki/360/Sailfish) - Horsepower boost on some engines
 
+* [NMEA](https://www.dolphin-charger.com/news/can-bus-nmea-2000-connect-electronics-on-board) - Marine on-board CAN device communications standard
 # Acronyms
 
 * AP - Autopilot
