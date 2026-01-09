@@ -11,7 +11,7 @@ Getting paid for my contract work at Mercury Marine
 * Kaleidoscope timesheets? <br>
 $${\color{red}Status \space - \space My \space LTTS \space email \space will \space not \space log \space in \space for \space access}$$
 
-# 3. Mercury Timesheet.
+# 3. Mercury Timesheet
 
 * Log in at http://ekb.mercmarine.com/CE/EKB/home.cfm. <br>
 $${\color{red}Status \space - \space Issue \space with \space User \space login, \space Please \space contact \space System \space Administrator}$$
@@ -23,6 +23,20 @@ $${\color{red}Status \space - \space Issue \space with \space User \space login,
 
 * Opens
   * You will need approval for PTO on 12/24, 12/26 & 12/31.
+
+## Config
+
+* To start out you will be putting your work into two “Project(s)” in OTL.
+
+* All of your onboarding and non-project type work goes under this:
+  * _106409 - Applied Software Engr (PD&E)_
+  * with a task of _“70.1 – General”_
+
+* Your software work for the Qt to Python should go under the following project:
+  * _109769 - Connectivity – Backend_
+  * with a task of _“10.0 – Labor”_
+
+* The “Type” should be _“Labor - Salaried - (Straight Time)”_
 
 &nbsp;
 
