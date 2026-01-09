@@ -10,7 +10,7 @@ Getting paid for my contract work at Mercury Marine
 
 * Kaleidoscope timesheets? <br>
 
-* myltts.ltts.com
+* [MyLTTS](https://myltts.ltts.com) (login outside of Mercury network)
 
 $${\color{red}Status \space - \space My \space LTTS \space email \space will \space not \space log \space in \space for \space access}$$
 
