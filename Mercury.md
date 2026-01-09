@@ -1,6 +1,7 @@
 
 * [Engineering Knowledge Base](http://ekb.mercmarine.com/CE/EKB/home.cfm) _(EKB)_
-** [Oracle Time & Labor (OTL)](http://mmebsprod.brunswick.com)
+
+** [Oracle Time & Labor](http://mmebsprod.brunswick.com) _(OTL)_
 
 * [Source Central](https://sourcecentral.mercmarine.com/sourcecentral/welcome)
 
