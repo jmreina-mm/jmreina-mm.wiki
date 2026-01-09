@@ -40,6 +40,10 @@ $${\color{red}Status \space - \space Issue \space with \space User \space login,
 
 * The “Type” should be _“Labor - Salaried - (Straight Time)”_
 
+## Flow
+
+* we need to show hours!
+
 &nbsp;
 
 Save and submit.
