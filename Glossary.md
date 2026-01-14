@@ -12,7 +12,7 @@
 
 * MFD - Multi-Function Display
 
-* PCM - ?
+* PCM - Propulsion Control Module _(Engine Controller)_
 
 * PJ2 - PJ2 - 'Precision Joystick v2'?
 
