@@ -39,7 +39,7 @@ $${\color{red}Status \space - \space My \space LTTS \space email \space will \sp
   * _109769 - Connectivity – Backend_
   * with a task of _“10.0 – Labor”_
 
-* The “Type” should be _“Labor - Salaried - (Straight Time)”_
+* The “Type” should be _“Outside Services Time - (Straight Time)”_
 
 ## Flow
 
