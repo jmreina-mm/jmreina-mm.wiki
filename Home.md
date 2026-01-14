@@ -30,4 +30,4 @@ Welcome to the jmreina-mm wiki!
 
 &nbsp;
 
-[Repo](https://github.com/jmreina-mm) | [[Glossary]]
+[Repo](https://github.com/jmreina-mm) | [Glossary](https://dev.azure.com/mercury-ase/Connectivity/_wiki/wikis/Callisto.wiki/367/Glossary)
