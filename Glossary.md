@@ -12,6 +12,8 @@
 
 * MFD - Multi-Function Display
 
+* PCM - ?
+
 * PJ2 - PJ2 - 'Precision Joystick v2'?
 
 * LCM - Low-cost Module
