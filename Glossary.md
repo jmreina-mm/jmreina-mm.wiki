@@ -14,7 +14,7 @@
 
 * PCM - Propulsion Control Module _(Engine Controller)_
 
-* PJ2 - PJ2 - 'Precision Joystick v2'?
+* PJ2 - PJ2 - Precision Joystick v2
 
 * LCM - Low-cost Module
 
