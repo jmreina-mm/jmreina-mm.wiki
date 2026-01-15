@@ -8,9 +8,9 @@ Getting paid for my contract work at Mercury Marine
 
 # 2. LTTS Timesheet - 
 
-* [MyLTTS](https://myltts.ltts.com) (login outside of Mercury network)<br><br>
+* [MyLTTS](https://myltts.ltts.com) (login outside of Mercury network)
 
-* [Kaleidoscope](https://performancemanager10.successfactors.com/sf/start?_s.crb=2ePmBOmBK5JFMQpKl61K5d78oE3z6GQf5lSLF4mz1vc%253d) <br>
+* [Kaleidoscope](https://performancemanager10.successfactors.com/sf/start?_s.crb=2ePmBOmBK5JFMQpKl61K5d78oE3z6GQf5lSLF4mz1vc%253d)
 
 # 3. Mercury Timesheet
 
