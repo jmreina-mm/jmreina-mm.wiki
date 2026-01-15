@@ -19,6 +19,8 @@
   * A facilitation guideline used in retrospectives, brainstorming, or group discussions
   * Helps participants focus on the "donut" (big picture and things within our control) rather than the "hole" (what we lack or can’t change)
 
+* https://www.cdw.com
+
 &nbsp;
 
 &nbsp;
