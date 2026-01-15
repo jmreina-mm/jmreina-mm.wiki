@@ -11,6 +11,8 @@
 
 * [[Active Trim]]
 
+* [G3]]
+
 # Opens
 
 * The Meeting/Retrospective _'Donut Rule'_
