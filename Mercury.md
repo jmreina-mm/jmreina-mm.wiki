@@ -11,7 +11,7 @@
 
 * [[Active Trim]]
 
-* [G3]]
+* [[G3]]
 
 # Opens
 
