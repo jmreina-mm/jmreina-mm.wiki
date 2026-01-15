@@ -8,7 +8,7 @@ Getting paid for my contract work at Mercury Marine
 
 # 2. LTTS Timesheet - 
 
-* Kaleidoscope timesheets? <br>
+* [Kaleidoscope](https://performancemanager10.successfactors.com/sf/start?_s.crb=2ePmBOmBK5JFMQpKl61K5d78oE3z6GQf5lSLF4mz1vc%253d) <br>
 
 * [MyLTTS](https://myltts.ltts.com) (login outside of Mercury network)<br><br>
 $${\color{red}Status \space - \space My \space LTTS \space email \space will \space not \space log \space in \space for \space access}$$
